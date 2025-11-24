@@ -1,0 +1,13 @@
+/* Global site styles for EnergiKollen */
+html, body {
+  height: 100%;
+  margin: 16px; /* change this value to adjust site-wide margin */
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Ensures Dash root respects the body spacing */
+#react-entry-point, .dash-app {
+  min-height: 100%;
+}
